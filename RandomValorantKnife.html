@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, inital-scale=1.0">
+<title> Valorant Knife Randomizer</title>
+<style>
+    body {
+        background-color: #0f1923;
+        color: white;
+        text-align: center;
+        font-family: 'Orbitron', sans-serif;
+        padding: 50px;
+    }
+
+    h1 {
+        color: #ff4655;
+    }
+
+    #knife-img {
+        width: 300px;
+        margin: 20px;
+        transition: transform 0.5s ease, opacity 0.5s ease;
+    }
+
+    .spin {
+        transform: rotate(360deg);
+    }
+
+    button {
+        background: #ff4655;
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 1.2em;
+    }
+
+    button:hover {
+        background: #ff6877;
+    }
+</style>
+</head>
+
+<body>
+    <h1> Your Valorant Knife Skin </h1>
+    <p> Click below to reveal your knife!</p>
+    <button onclick="getKnife()"> Randomize</button>
+    <div> 
+        <h2 id="knife-name"></h2>
+        <img id="knife-img" src="" alt="">
+    </div>
+</body>
+
+</html>
