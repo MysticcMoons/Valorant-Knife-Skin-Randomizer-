@@ -1,2 +1,2 @@
 # Valorant-Knife-Skin-Randomizer-
-This is a little WIP project I am doing because I reallty enjoy VALORANT.
+This is a little WIP project I am doing because I reallty enjoy VALORANT.  This project essentially will randomize a knife skin from the game as "your knife". This project is something I enjoy working on while I'm watching TV or relaxing. For the images, the goal is to automate the process of all the photos being hard-coded in. The reason for a hard code is so that if a link on the internet goes down it would be no issue, making the site more reliable. 
